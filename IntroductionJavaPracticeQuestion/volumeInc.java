@@ -13,7 +13,7 @@ public class volumeInc {
         } else {
             int res1 = v1 - v2;
             System.out.println("The tv incresing vol by : " + res1);
-
         }
+        sc.close();
     }
 }
