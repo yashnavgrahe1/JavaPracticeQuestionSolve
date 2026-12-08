@@ -5,26 +5,22 @@ public class twinPrimeNum46 {
         Scanner sc = new Scanner(System.in);
         System.out.print("enter the prime number (1-N) : ");
         int num = sc.nextInt();
-
-        for (int i = 3; i <= num; i++) {
-            int count = 0, k = 0;
-            for (int j = 1; j <= i; j++) {
-                if (i % j == 0) {
+        int prevPrime = 0;
+        for (int i = 1; i <= num; i++) {
+            int temp = i, j = 1, count = 0;
+            while (j <= i) {
+                if (temp % j == 0 && temp % temp == 0) {
                     count++;
                 }
+                j++;
             }
             if (count == 2) {
-                while (k < 2) {
-                    int k1 = 0, k2 = 0;
-                    if (k == 0) {
-                        k1 = i;
-                    } else if (k == 1) {
-                        k2 = i;
-                    }
-                    System.out.print("(" + k1 + "," + k2 + ")");
-                    k++;
+                if (prevPrime != 0 && (i - prevPrime == 2)) {
+                    System.out.print("(" + prevPrime + "," + i + ") ");
                 }
+                prevPrime = i;
             }
         }
+        sc.close();
     }
 }

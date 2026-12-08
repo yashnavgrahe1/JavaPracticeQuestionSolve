@@ -13,5 +13,6 @@ public class peronicNum45 {
                 System.out.print(res + " ");
             }
         }
+        sc.close();
     }
 }

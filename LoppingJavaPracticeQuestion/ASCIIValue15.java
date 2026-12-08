@@ -17,6 +17,7 @@ public class ASCIIValue15 {
             // }
             i++;
         }
+        sc.close();
     }
 
 }

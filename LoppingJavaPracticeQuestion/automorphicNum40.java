@@ -20,5 +20,6 @@ public class automorphicNum40 {
                 System.out.print(i + " ");
             }
         }
+        sc.close();
     }
 }
